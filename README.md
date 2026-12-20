@@ -54,7 +54,7 @@ The files must be here: `ux0:data/desvita/`. For example, `ux0:data/desvita/titl
 
 ## Controls
 
-As in the original, **○ confirms and ✕ goes back** in menus.
+**○ confirms and ✕ goes back** in menus.
 
 | Button | What it does |
 |---|---|
