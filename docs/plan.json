@@ -1,0 +1,978 @@
+{
+"disc": {
+"CHR/C0000/c0000.anibnd": 1698906,
+"CHR/C0000/c0000.chrbnd": 115024,
+"CHR/C0000/c0000_a0x.anibnd": 8253440,
+"CHR/C0000/c0000_a1x.anibnd": 4867648,
+"CHR/C0000/c0000_a2x.anibnd": 4123456,
+"CHR/C0000/c0000_a3x.anibnd": 2095584,
+"CHR/C0000/c0000_a4x.anibnd": 1683696,
+"CHR/C1030/c1030.anibnd": 1171216,
+"CHR/C1030/c1030.chrbnd": 3126184,
+"CHR/C2000/c2000.anibnd": 1303280,
+"CHR/C2000/c2000.chrbnd": 1726196,
+"CHR/C2010/c2010.anibnd": 1510464,
+"CHR/C2010/c2010.chrbnd": 2686080,
+"CHR/C2020/c2020.anibnd": 1666720,
+"CHR/C2020/c2020.chrbnd": 3205508,
+"CHR/C6050/c6050.anibnd": 4167552,
+"CHR/C6050/c6050.chrbnd": 10362650,
+"FACEGEN/facegen.fgbnd": 4086672,
+"FONT/NA_ENGLISH/dsfont24.ccm": 19712,
+"FONT/NA_ENGLISH/dsfont24.tpf": 699264,
+"FONT/NA_ENGLISH/talkfont24.ccm": 19616,
+"FONT/NA_ENGLISH/talkfont24.tpf": 349696,
+"MAP/M08/m08_0100.tpf": 8559360,
+"MAP/M08/m08_0101.tpf": 7355392,
+"MAP/M08/m08_0110.tpf": 4178944,
+"MAP/M08/m08_0200.tpf": 9390720,
+"MAP/M08/m08_0201.tpf": 4895488,
+"MAP/M08/m08_0202.tpf": 7343232,
+"MAP/M08/m08_0210.tpf": 2293632,
+"MAP/M08/m08_0300.tpf": 8197504,
+"MAP/M08/m08_0301.tpf": 3750784,
+"MAP/M08/m08_0302.tpf": 11185408,
+"MAP/M08/m08_0310.tpf": 2319616,
+"MAP/M08/m08_0808.tpf": 491776,
+"MAP/M08/m08_9999.tpf": 738048,
+"MAP/M08_00_00_00/h0000B0.hkx": 534048,
+"MAP/M08_00_00_00/h0010B0.hkx": 4384,
+"MAP/M08_00_00_00/h1000B0.hkx": 30720,
+"MAP/M08_00_00_00/h1001B0.hkx": 30144,
+"MAP/M08_00_00_00/h1002B0.hkx": 31136,
+"MAP/M08_00_00_00/h1010B0.hkx": 20240,
+"MAP/M08_00_00_00/h1020B0.hkx": 15280,
+"MAP/M08_00_00_00/h1100B0.hkx": 12240,
+"MAP/M08_00_00_00/h1101B0.hkx": 12240,
+"MAP/M08_00_00_00/h2040B0.hkx": 76176,
+"MAP/M08_00_00_00/h2500B0.hkx": 80816,
+"MAP/M08_00_00_00/h2501B0.hkx": 8816,
+"MAP/M08_00_00_00/h2502B0.hkx": 82704,
+"MAP/M08_00_00_00/h2503B0.hkx": 22688,
+"MAP/M08_00_00_00/h2504B0.hkx": 6464,
+"MAP/M08_00_00_00/h2600B0.hkx": 19776,
+"MAP/M08_00_00_00/h3000B0.hkx": 24528,
+"MAP/M08_00_00_00/h3010B0.hkx": 33408,
+"MAP/M08_00_00_00/h3020B0.hkx": 8352,
+"MAP/M08_00_00_00/h3100B0.hkx": 75808,
+"MAP/M08_00_00_00/h4000B0.hkx": 18032,
+"MAP/M08_00_00_00/h4001B0.hkx": 119376,
+"MAP/M08_00_00_00/h4012B0.hkx": 56480,
+"MAP/M08_00_00_00/h5000B0.hkx": 22128,
+"MAP/M08_00_00_00/h6000B0.hkx": 8704,
+"MAP/M08_00_00_00/l0000B0.hkx": 539680,
+"MAP/M08_00_00_00/l0010B0.hkx": 4384,
+"MAP/M08_00_00_00/l1000B0.hkx": 8592,
+"MAP/M08_00_00_00/l1001B0.hkx": 8608,
+"MAP/M08_00_00_00/l1002B0.hkx": 8608,
+"MAP/M08_00_00_00/l1010B0.hkx": 10608,
+"MAP/M08_00_00_00/l1020B0.hkx": 5264,
+"MAP/M08_00_00_00/l1100B0.hkx": 12128,
+"MAP/M08_00_00_00/l1101B0.hkx": 12128,
+"MAP/M08_00_00_00/l2040B0.hkx": 50224,
+"MAP/M08_00_00_00/l2500B0.hkx": 33232,
+"MAP/M08_00_00_00/l2501B0.hkx": 8800,
+"MAP/M08_00_00_00/l2502B0.hkx": 74224,
+"MAP/M08_00_00_00/l2503B0.hkx": 17360,
+"MAP/M08_00_00_00/l2504B0.hkx": 6464,
+"MAP/M08_00_00_00/l2600B0.hkx": 3904,
+"MAP/M08_00_00_00/l3000B0.hkx": 23312,
+"MAP/M08_00_00_00/l3010B0.hkx": 32496,
+"MAP/M08_00_00_00/l3020B0.hkx": 4096,
+"MAP/M08_00_00_00/l3100B0.hkx": 69744,
+"MAP/M08_00_00_00/l4000B0.hkx": 16864,
+"MAP/M08_00_00_00/l4001B0.hkx": 111008,
+"MAP/M08_00_00_00/l4012B0.hkx": 56608,
+"MAP/M08_00_00_00/l5000B0.hkx": 14288,
+"MAP/M08_00_00_00/l6000B0.hkx": 7840,
+"MAP/M08_00_00_00/m0000B0.flver": 123200,
+"MAP/M08_00_00_00/m0001B0.flver": 21504,
+"MAP/M08_00_00_00/m0100B0.flver": 3104,
+"MAP/M08_00_00_00/m0101B0.flver": 11424,
+"MAP/M08_00_00_00/m0102B0.flver": 8992,
+"MAP/M08_00_00_00/m0300B0.flver": 66176,
+"MAP/M08_00_00_00/m08_00_00_00.tpf": 17024,
+"MAP/M08_00_00_00/m1000B0.flver": 245888,
+"MAP/M08_00_00_00/m1001B0.flver": 214912,
+"MAP/M08_00_00_00/m1002B0.flver": 219616,
+"MAP/M08_00_00_00/m1010B0.flver": 326272,
+"MAP/M08_00_00_00/m1011B0.flver": 61824,
+"MAP/M08_00_00_00/m1012B0.flver": 90144,
+"MAP/M08_00_00_00/m1020B0.flver": 78176,
+"MAP/M08_00_00_00/m1100B0.flver": 63040,
+"MAP/M08_00_00_00/m1101B0.flver": 65216,
+"MAP/M08_00_00_00/m1200B0.flver": 8928,
+"MAP/M08_00_00_00/m1300B0.flver": 14656,
+"MAP/M08_00_00_00/m1301B0.flver": 36352,
+"MAP/M08_00_00_00/m1303B0.flver": 1778336,
+"MAP/M08_00_00_00/m1304B0.flver": 283712,
+"MAP/M08_00_00_00/m1305B0.flver": 330944,
+"MAP/M08_00_00_00/m1306B0.flver": 189440,
+"MAP/M08_00_00_00/m1308B0.flver": 37280,
+"MAP/M08_00_00_00/m1309B0.flver": 39744,
+"MAP/M08_00_00_00/m1310B0.flver": 379296,
+"MAP/M08_00_00_00/m2040B0.flver": 971552,
+"MAP/M08_00_00_00/m2500B0.flver": 666912,
+"MAP/M08_00_00_00/m2501B0.flver": 276256,
+"MAP/M08_00_00_00/m2502B0.flver": 680000,
+"MAP/M08_00_00_00/m2503B0.flver": 414112,
+"MAP/M08_00_00_00/m2504B0.flver": 43840,
+"MAP/M08_00_00_00/m2505B0.flver": 89120,
+"MAP/M08_00_00_00/m2600B0.flver": 69600,
+"MAP/M08_00_00_00/m3000B0.flver": 445664,
+"MAP/M08_00_00_00/m3001B0.flver": 133888,
+"MAP/M08_00_00_00/m3010B0.flver": 381152,
+"MAP/M08_00_00_00/m3020B0.flver": 134080,
+"MAP/M08_00_00_00/m3100B0.flver": 995296,
+"MAP/M08_00_00_00/m3110B0.flver": 495360,
+"MAP/M08_00_00_00/m4000B0.flver": 344608,
+"MAP/M08_00_00_00/m4010B0.flver": 673440,
+"MAP/M08_00_00_00/m4011B0.flver": 450976,
+"MAP/M08_00_00_00/m4012B0.flver": 209888,
+"MAP/M08_00_00_00/m5000B0.flver": 357536,
+"MAP/M08_00_00_00/m6000B0.flver": 9536,
+"MAP/M08_00_00_00/m7580B0.flver": 93600,
+"MAP/M08_00_00_00/m7590B0.flver": 191200,
+"MAP/M08_00_00_00/m7600B0.flver": 117056,
+"MAP/M08_00_00_00/m7777B0.flver": 9920,
+"MAP/M08_00_00_00/m8000B0.flver": 4576,
+"MAP/M08_00_00_00/m9920B0.flver": 12000,
+"MAP/M08_00_00_00/m9921B0.flver": 2112,
+"MAP/M08_01_00_00/h0000B1.hkx": 48656,
+"MAP/M08_01_00_00/h0001B1.hkx": 143552,
+"MAP/M08_01_00_00/h0002B1.hkx": 91056,
+"MAP/M08_01_00_00/h0003B1.hkx": 215680,
+"MAP/M08_01_00_00/h0008B1.hkx": 85696,
+"MAP/M08_01_00_00/h0010B1.hkx": 70816,
+"MAP/M08_01_00_00/h0012B1.hkx": 74688,
+"MAP/M08_01_00_00/h0013B1.hkx": 80016,
+"MAP/M08_01_00_00/h0014B1.hkx": 128448,
+"MAP/M08_01_00_00/h0015B1.hkx": 54608,
+"MAP/M08_01_00_00/h0016B1.hkx": 90192,
+"MAP/M08_01_00_00/h0017B1.hkx": 43280,
+"MAP/M08_01_00_00/h0018B1.hkx": 41584,
+"MAP/M08_01_00_00/h0019B1.hkx": 162480,
+"MAP/M08_01_00_00/h0020B1.hkx": 21840,
+"MAP/M08_01_00_00/h0021B1.hkx": 152672,
+"MAP/M08_01_00_00/h0022B1.hkx": 67792,
+"MAP/M08_01_00_00/h0023B1.hkx": 115232,
+"MAP/M08_01_00_00/h0024B1.hkx": 88192,
+"MAP/M08_01_00_00/h0025B1.hkx": 36336,
+"MAP/M08_01_00_00/h0026B1.hkx": 70320,
+"MAP/M08_01_00_00/h0029B1.hkx": 34528,
+"MAP/M08_01_00_00/l0000B1.hkx": 24352,
+"MAP/M08_01_00_00/l0001B1.hkx": 35152,
+"MAP/M08_01_00_00/l0002B1.hkx": 17200,
+"MAP/M08_01_00_00/l0003B1.hkx": 93680,
+"MAP/M08_01_00_00/l0008B1.hkx": 43248,
+"MAP/M08_01_00_00/l0010B1.hkx": 4032,
+"MAP/M08_01_00_00/l0012B1.hkx": 20688,
+"MAP/M08_01_00_00/l0013B1.hkx": 33936,
+"MAP/M08_01_00_00/l0014B1.hkx": 46880,
+"MAP/M08_01_00_00/l0015B1.hkx": 3952,
+"MAP/M08_01_00_00/l0016B1.hkx": 44624,
+"MAP/M08_01_00_00/l0017B1.hkx": 20272,
+"MAP/M08_01_00_00/l0018B1.hkx": 10880,
+"MAP/M08_01_00_00/l0019B1.hkx": 148656,
+"MAP/M08_01_00_00/l0020B1.hkx": 3984,
+"MAP/M08_01_00_00/l0021B1.hkx": 105136,
+"MAP/M08_01_00_00/l0022B1.hkx": 31968,
+"MAP/M08_01_00_00/l0023B1.hkx": 36880,
+"MAP/M08_01_00_00/l0024B1.hkx": 48176,
+"MAP/M08_01_00_00/l0025B1.hkx": 16592,
+"MAP/M08_01_00_00/l0026B1.hkx": 55920,
+"MAP/M08_01_00_00/l0029B1.hkx": 11888,
+"MAP/M08_01_00_00/m0010B1.flver": 6720,
+"MAP/M08_01_00_00/m0020B1.flver": 9984,
+"MAP/M08_01_00_00/m0022B1.flver": 9984,
+"MAP/M08_01_00_00/m0030B1.flver": 65376,
+"MAP/M08_01_00_00/m0035B1.flver": 68032,
+"MAP/M08_01_00_00/m0036B1.flver": 65376,
+"MAP/M08_01_00_00/m0037B1.flver": 65376,
+"MAP/M08_01_00_00/m0500B1.flver": 41696,
+"MAP/M08_01_00_00/m08_01_00_00.tpf": 16,
+"MAP/M08_01_00_00/m1001B1.flver": 236544,
+"MAP/M08_01_00_00/m1201B1.flver": 372096,
+"MAP/M08_01_00_00/m1202B1.flver": 344224,
+"MAP/M08_01_00_00/m1300B1.flver": 142432,
+"MAP/M08_01_00_00/m1310B1.flver": 83008,
+"MAP/M08_01_00_00/m1320B1.flver": 354368,
+"MAP/M08_01_00_00/m1500B1.flver": 723040,
+"MAP/M08_01_00_00/m1600B1.flver": 438048,
+"MAP/M08_01_00_00/m1800B1.flver": 406048,
+"MAP/M08_01_00_00/m2000B1.flver": 741216,
+"MAP/M08_01_00_00/m2001B1.flver": 696160,
+"MAP/M08_01_00_00/m2002B1.flver": 65984,
+"MAP/M08_01_00_00/m2004B1.flver": 16800,
+"MAP/M08_01_00_00/m2005B1.flver": 4896,
+"MAP/M08_01_00_00/m2010B1.flver": 10944,
+"MAP/M08_01_00_00/m2050B1.flver": 23264,
+"MAP/M08_01_00_00/m3000B1.flver": 133952,
+"MAP/M08_01_00_00/m3100B1.flver": 12672,
+"MAP/M08_01_00_00/m3101B1.flver": 31360,
+"MAP/M08_01_00_00/m3102B1.flver": 50208,
+"MAP/M08_01_00_00/m3110B1.flver": 55648,
+"MAP/M08_01_00_00/m3200B1.flver": 135136,
+"MAP/M08_01_00_00/m3500B1.flver": 82688,
+"MAP/M08_01_00_00/m3600B1.flver": 35488,
+"MAP/M08_01_00_00/m3700B1.flver": 702688,
+"MAP/M08_01_00_00/m4110B1.flver": 52992,
+"MAP/M08_01_00_00/m4200B1.flver": 513792,
+"MAP/M08_01_00_00/m4210B1.flver": 38304,
+"MAP/M08_01_00_00/m4250B1.flver": 80512,
+"MAP/M08_01_00_00/m4300B1.flver": 477600,
+"MAP/M08_01_00_00/m4350B1.flver": 129280,
+"MAP/M08_01_00_00/m4600B1.flver": 368064,
+"MAP/M08_01_00_00/m4700B1.flver": 375200,
+"MAP/M08_01_00_00/m4800B1.flver": 71680,
+"MAP/M08_01_00_00/m7000B1.flver": 81056,
+"MAP/M08_01_00_00/m7010B1.flver": 46784,
+"MAP/M08_01_00_00/m8000B1.flver": 46752,
+"MAP/M08_01_00_00/m8500B1.flver": 467392,
+"MAP/M08_01_00_00/m8501B1.flver": 86880,
+"MAP/M08_01_00_00/m8502B1.flver": 103968,
+"MAP/M08_01_00_00/m8503B1.flver": 69664,
+"MAP/M08_01_00_00/m9900B1.flver": 26464,
+"MAP/M08_02_00_00/h0001B2.hkx": 206016,
+"MAP/M08_02_00_00/h0042B2.hkx": 11456,
+"MAP/M08_02_00_00/h0043B2.hkx": 15232,
+"MAP/M08_02_00_00/h0047B2.hkx": 8656,
+"MAP/M08_02_00_00/h0200B2.hkx": 17376,
+"MAP/M08_02_00_00/h0201B2.hkx": 9056,
+"MAP/M08_02_00_00/h1020B2.hkx": 3552,
+"MAP/M08_02_00_00/h9000B2.hkx": 26672,
+"MAP/M08_02_00_00/h9001B2.hkx": 30144,
+"MAP/M08_02_00_00/h9002B2.hkx": 46976,
+"MAP/M08_02_00_00/h9003B2.hkx": 63072,
+"MAP/M08_02_00_00/h9004B2.hkx": 99200,
+"MAP/M08_02_00_00/h9007B2.hkx": 40416,
+"MAP/M08_02_00_00/h9008B2.hkx": 15520,
+"MAP/M08_02_00_00/h9500B2.hkx": 15648,
+"MAP/M08_02_00_00/l0001B2.hkx": 78592,
+"MAP/M08_02_00_00/l0042B2.hkx": 11456,
+"MAP/M08_02_00_00/l0043B2.hkx": 16256,
+"MAP/M08_02_00_00/l0047B2.hkx": 8656,
+"MAP/M08_02_00_00/l0200B2.hkx": 4400,
+"MAP/M08_02_00_00/l0201B2.hkx": 4768,
+"MAP/M08_02_00_00/l1020B2.hkx": 3568,
+"MAP/M08_02_00_00/l9000B2.hkx": 15840,
+"MAP/M08_02_00_00/l9001B2.hkx": 20480,
+"MAP/M08_02_00_00/l9002B2.hkx": 12064,
+"MAP/M08_02_00_00/l9003B2.hkx": 36864,
+"MAP/M08_02_00_00/l9004B2.hkx": 28816,
+"MAP/M08_02_00_00/l9007B2.hkx": 12672,
+"MAP/M08_02_00_00/l9008B2.hkx": 13744,
+"MAP/M08_02_00_00/l9500B2.hkx": 15648,
+"MAP/M08_02_00_00/m0000B2.flver": 72256,
+"MAP/M08_02_00_00/m0001B2.flver": 1202944,
+"MAP/M08_02_00_00/m0002B2.flver": 139072,
+"MAP/M08_02_00_00/m0006B2.flver": 55040,
+"MAP/M08_02_00_00/m0007B2.flver": 50304,
+"MAP/M08_02_00_00/m0008B2.flver": 88864,
+"MAP/M08_02_00_00/m0026B2.flver": 100384,
+"MAP/M08_02_00_00/m0027B2.flver": 150400,
+"MAP/M08_02_00_00/m0028B2.flver": 158208,
+"MAP/M08_02_00_00/m0029B2.flver": 160960,
+"MAP/M08_02_00_00/m0031B2.flver": 127840,
+"MAP/M08_02_00_00/m0040B2.flver": 10816,
+"MAP/M08_02_00_00/m0041B2.flver": 9760,
+"MAP/M08_02_00_00/m0042B2.flver": 16032,
+"MAP/M08_02_00_00/m0043B2.flver": 137376,
+"MAP/M08_02_00_00/m0044B2.flver": 119584,
+"MAP/M08_02_00_00/m0045B2.flver": 348352,
+"MAP/M08_02_00_00/m0046B2.flver": 412512,
+"MAP/M08_02_00_00/m0047B2.flver": 15232,
+"MAP/M08_02_00_00/m0048B2.flver": 475360,
+"MAP/M08_02_00_00/m0050B2.flver": 4608,
+"MAP/M08_02_00_00/m0054B2.flver": 98336,
+"MAP/M08_02_00_00/m0055B2.flver": 83104,
+"MAP/M08_02_00_00/m0056B2.flver": 87552,
+"MAP/M08_02_00_00/m0057B2.flver": 42592,
+"MAP/M08_02_00_00/m0200B2.flver": 11552,
+"MAP/M08_02_00_00/m0201B2.flver": 5664,
+"MAP/M08_02_00_00/m08_02_00_00.tpf": 16,
+"MAP/M08_02_00_00/m9000B2.flver": 1032096,
+"MAP/M08_02_00_00/m9001B2.flver": 103904,
+"MAP/M08_02_00_00/m9002B2.flver": 1883456,
+"MAP/M08_02_00_00/m9005B2.flver": 329600,
+"MAP/M08_02_00_00/m9007B2.flver": 582048,
+"MAP/M08_02_00_00/m9008B2.flver": 372000,
+"MAP/M08_02_00_00/m9040B2.flver": 32256,
+"MAP/M08_02_00_00/m9041B2.flver": 35616,
+"MAP/M08_02_00_00/m9100B2.flver": 7904,
+"MAP/M08_02_00_00/m9101B2.flver": 5408,
+"MAP/M08_02_00_00/m9102B2.flver": 6016,
+"MAP/M08_02_00_00/m9103B2.flver": 5024,
+"MAP/M08_02_00_00/m9500B2.flver": 172736,
+"MAP/M08_02_00_00/m9999B2.flver": 8416,
+"MAP/MAPSTUDIO/m08_00_00_00.msb": 72176,
+"MAP/MAPSTUDIO/m08_01_00_00.msb": 99600,
+"MAP/MAPSTUDIO/m08_02_00_00.msb": 50288,
+"MAP/m08_00_00_00/n0000B0.nvm": 37144,
+"MAP/m08_00_00_00/n1000B0.nvm": 6104,
+"MAP/m08_00_00_00/n1001B0.nvm": 6088,
+"MAP/m08_00_00_00/n1002B0.nvm": 6088,
+"MAP/m08_00_00_00/n1010B0.nvm": 6104,
+"MAP/m08_00_00_00/n1020B0.nvm": 6572,
+"MAP/m08_00_00_00/n2040B0.nvm": 8732,
+"MAP/m08_00_00_00/n2500B0.nvm": 7596,
+"MAP/m08_00_00_00/n2501B0.nvm": 6276,
+"MAP/m08_00_00_00/n2502B0.nvm": 8064,
+"MAP/m08_00_00_00/n2503B0.nvm": 8136,
+"MAP/m08_00_00_00/n2504B0.nvm": 6276,
+"MAP/m08_00_00_00/n3000B0.nvm": 6660,
+"MAP/m08_00_00_00/n3100B0.nvm": 6564,
+"MAP/m08_00_00_00/n4000B0.nvm": 6224,
+"MAP/m08_00_00_00/n4001B0.nvm": 7276,
+"MAP/m08_00_00_00/n6000B0.nvm": 6156,
+"MAP/m08_00_00_00/n6001B0.nvm": 6276,
+"MAP/m08_01_00_00/n0000B1.nvm": 7024,
+"MAP/m08_01_00_00/n0001B1.nvm": 8464,
+"MAP/m08_01_00_00/n0002B1.nvm": 11336,
+"MAP/m08_01_00_00/n0003B1.nvm": 7612,
+"MAP/m08_01_00_00/n0004B1.nvm": 6596,
+"MAP/m08_01_00_00/n0005B1.nvm": 7588,
+"MAP/m08_01_00_00/n0006B1.nvm": 6628,
+"MAP/m08_01_00_00/n0007B1.nvm": 8008,
+"MAP/m08_01_00_00/n0008B1.nvm": 9200,
+"MAP/m08_01_00_00/n0009B1.nvm": 6068,
+"MAP/m08_01_00_00/n0012B1.nvm": 7996,
+"MAP/m08_01_00_00/n0013B1.nvm": 8352,
+"MAP/m08_01_00_00/n0014B1.nvm": 8744,
+"MAP/m08_01_00_00/n0016B1.nvm": 6708,
+"MAP/m08_01_00_00/n0017B1.nvm": 6240,
+"MAP/m08_01_00_00/n0018B1.nvm": 6344,
+"MAP/m08_01_00_00/n0019B1.nvm": 9036,
+"MAP/m08_01_00_00/n0021B1.nvm": 10152,
+"MAP/m08_01_00_00/n0022B1.nvm": 8176,
+"MAP/m08_01_00_00/n0023B1.nvm": 9008,
+"MAP/m08_01_00_00/n0024B1.nvm": 10576,
+"MAP/m08_01_00_00/n0025B1.nvm": 7932,
+"MAP/m08_01_00_00/n0026B1.nvm": 7400,
+"MAP/m08_01_00_00/n0027B1.nvm": 6848,
+"MAP/m08_01_00_00/n0028B1.nvm": 6820,
+"MAP/m08_01_00_00/n0029B1.nvm": 6276,
+"MAP/m08_02_00_00/n0001B2.nvm": 6688,
+"MAP/m08_02_00_00/n9000B2.nvm": 7216,
+"MAP/m08_02_00_00/n9001B2.nvm": 7804,
+"MAP/m08_02_00_00/n9002B2.nvm": 7568,
+"MAP/m08_02_00_00/n9003B2.nvm": 7760,
+"MAP/m08_02_00_00/n9004B2.nvm": 8104,
+"MAP/m08_02_00_00/n9007B2.nvm": 7892,
+"MAP/m08_02_00_00/n9008B2.nvm": 9876,
+"MENU/00.tpf": 699264,
+"MENU/01.tpf": 699264,
+"MENU/02.tpf": 699264,
+"MENU/03.tpf": 699264,
+"MENU/04.tpf": 699264,
+"MENU/05.tpf": 699264,
+"MENU/06.tpf": 699264,
+"MENU/07.tpf": 699264,
+"MENU/08.tpf": 699264,
+"MENU/09.tpf": 699264,
+"MENU/10.tpf": 699264,
+"MENU/11.tpf": 699264,
+"MENU/12.tpf": 699264,
+"MENU/13.tpf": 699264,
+"MENU/14.tpf": 699264,
+"MENU/15.tpf": 699264,
+"MENU/16.tpf": 699264,
+"MENU/icon.tpf": 3211520,
+"MENU/menu.drb": 563440,
+"MENU/menu.tpf": 9881344,
+"MENU/nowloading00.drb": 18752,
+"MENU/nowloading00.tpf": 524416,
+"MENU/nowloading01.drb": 18784,
+"MENU/nowloading02.drb": 18752,
+"MENU/nowloading03.drb": 10672,
+"MENU/nowloading04.drb": 18752,
+"MENU/nowloading05.drb": 18752,
+"MENU/nowloading06.drb": 18752,
+"MENU/nowloading07.drb": 18752,
+"MENU/nowloading08.drb": 18752,
+"MENU/nowloading09.drb": 18752,
+"MENU/nowloading10.drb": 18752,
+"MENU/nowloading11.drb": 18752,
+"MENU/nowloading12.drb": 18752,
+"MENU/nowloading13.drb": 18752,
+"MENU/nowloading14.drb": 18752,
+"MENU/nowloading15.drb": 18752,
+"MENU/nowloading16.drb": 18752,
+"MOVIE/ds_opening.pam": 691761152,
+"MOVIE/ds_title.pam": 39942144,
+"MSG/NA_ENGLISH/item.msgbnd": 1132828,
+"MSG/NA_ENGLISH/menu.msgbnd": 286440,
+"MTD/SFX/s[blood_letter].mtd": 1444,
+"MTD/mtd.mtdbnd": 585276,
+"OBJ/o0000.objbnd": 3168144,
+"OBJ/o0100.objbnd": 1487168,
+"OBJ/o0102.objbnd": 1588608,
+"OBJ/o0103.objbnd": 301008,
+"OBJ/o0105.objbnd": 167312,
+"OBJ/o0106.objbnd": 165808,
+"OBJ/o0120.objbnd": 1082320,
+"OBJ/o0121.objbnd": 1618688,
+"OBJ/o0122.objbnd": 1580128,
+"OBJ/o0123.objbnd": 1583248,
+"OBJ/o0200.objbnd": 225200,
+"OBJ/o0206.objbnd": 71552,
+"OBJ/o0207.objbnd": 93360,
+"OBJ/o0210.objbnd": 535776,
+"OBJ/o0211.objbnd": 213168,
+"OBJ/o0222.objbnd": 351408,
+"OBJ/o0301.objbnd": 96608,
+"OBJ/o0400.objbnd": 628192,
+"OBJ/o0500.objbnd": 1009584,
+"OBJ/o0502.objbnd": 1266000,
+"OBJ/o0503.objbnd": 1242768,
+"OBJ/o8110.objbnd": 4512,
+"OBJ/o8111.objbnd": 4832,
+"OTHER/default.rumblebnd": 304048,
+"PARAM/DRAWPARAM/a08_drawparam.parambnd": 64365,
+"PARAM/GAMEPARAM/gameparamna.parambnd": 1973317,
+"PARAMDEF/aistandardinfo.paramdef": 8416,
+"PARAMDEF/atkparam.paramdef": 15536,
+"PARAMDEF/behaviorparam.paramdef": 4384,
+"PARAMDEF/bulletparam.paramdef": 11296,
+"PARAMDEF/calccorrectgraph.paramdef": 4432,
+"PARAMDEF/charainitparam.paramdef": 14432,
+"PARAMDEF/dofbank.paramdef": 2112,
+"PARAMDEF/enemystandardinfo.paramdef": 4272,
+"PARAMDEF/envlighttexbank.paramdef": 18048,
+"PARAMDEF/equipmtrlsetparam.paramdef": 2352,
+"PARAMDEF/equipparamaccessory.paramdef": 2944,
+"PARAMDEF/equipparamgoods.paramdef": 6784,
+"PARAMDEF/equipparamprotector.paramdef": 14368,
+"PARAMDEF/equipparamweapon.paramdef": 17920,
+"PARAMDEF/facegenparam.paramdef": 20960,
+"PARAMDEF/fogbank.paramdef": 1600,
+"PARAMDEF/gameareaparam.paramdef": 688,
+"PARAMDEF/gameinfoparam.paramdef": 1168,
+"PARAMDEF/itemlotparam.paramdef": 15248,
+"PARAMDEF/lensflarebank.paramdef": 2144,
+"PARAMDEF/lensflareexbank.paramdef": 1552,
+"PARAMDEF/lightbank.paramdef": 10448,
+"PARAMDEF/lightscatteringbank.paramdef": 3088,
+"PARAMDEF/magicparam.paramdef": 4080,
+"PARAMDEF/menuparamcolortable.paramdef": 832,
+"PARAMDEF/missileparam.paramdef": 3440,
+"PARAMDEF/moveparam.paramdef": 5984,
+"PARAMDEF/npcatkparam.paramdef": 7280,
+"PARAMDEF/npcparam.paramdef": 26336,
+"PARAMDEF/npcthinkparam.paramdef": 8016,
+"PARAMDEF/objectparam.paramdef": 2144,
+"PARAMDEF/pointlightbank.paramdef": 1488,
+"PARAMDEF/qwcchangeparam.paramdef": 1568,
+"PARAMDEF/qwcjudgeparam.paramdef": 1632,
+"PARAMDEF/ragdollparam.paramdef": 2784,
+"PARAMDEF/shadowbank.paramdef": 3232,
+"PARAMDEF/shoplineupparam.paramdef": 1936,
+"PARAMDEF/skeletonparam.paramdef": 1040,
+"PARAMDEF/skillparam.paramdef": 2048,
+"PARAMDEF/speffect.paramdef": 23008,
+"PARAMDEF/talkparam.paramdef": 1616,
+"PARAMDEF/throwparam.paramdef": 4064,
+"PARAMDEF/tonecorrectbank.paramdef": 1488,
+"PARAMDEF/tonemapbank.paramdef": 1744,
+"PARTS/am_f_0000.partsbnd": 93376,
+"PARTS/am_f_5010.partsbnd": 698160,
+"PARTS/am_f_6000.partsbnd": 494096,
+"PARTS/am_f_6010.partsbnd": 498096,
+"PARTS/am_f_7000.partsbnd": 505104,
+"PARTS/am_f_7010.partsbnd": 642192,
+"PARTS/am_f_8000.partsbnd": 489424,
+"PARTS/am_f_8010.partsbnd": 496176,
+"PARTS/am_m_0000.partsbnd": 92480,
+"PARTS/am_m_0000_l.partsbnd": 56976,
+"PARTS/am_m_5010.partsbnd": 649776,
+"PARTS/am_m_6000.partsbnd": 625200,
+"PARTS/am_m_6010.partsbnd": 636528,
+"PARTS/am_m_6010_l.partsbnd": 166944,
+"PARTS/am_m_7000.partsbnd": 524240,
+"PARTS/am_m_7010.partsbnd": 632240,
+"PARTS/am_m_8000.partsbnd": 514928,
+"PARTS/am_m_8010.partsbnd": 669872,
+"PARTS/am_m_8010_l.partsbnd": 610272,
+"PARTS/bd_f_0000.partsbnd": 2203072,
+"PARTS/bd_f_5010.partsbnd": 1716448,
+"PARTS/bd_f_6000.partsbnd": 1714080,
+"PARTS/bd_f_6010.partsbnd": 1840832,
+"PARTS/bd_f_7000.partsbnd": 1786560,
+"PARTS/bd_f_7010.partsbnd": 1891456,
+"PARTS/bd_f_8000.partsbnd": 1743808,
+"PARTS/bd_f_8010.partsbnd": 1828704,
+"PARTS/bd_m_0000.partsbnd": 483360,
+"PARTS/bd_m_0000_l.partsbnd": 152096,
+"PARTS/bd_m_5010.partsbnd": 1740064,
+"PARTS/bd_m_6000.partsbnd": 1771808,
+"PARTS/bd_m_6010.partsbnd": 1772608,
+"PARTS/bd_m_6010_l.partsbnd": 495968,
+"PARTS/bd_m_7000.partsbnd": 1778688,
+"PARTS/bd_m_7010.partsbnd": 2366592,
+"PARTS/bd_m_8000.partsbnd": 1743744,
+"PARTS/bd_m_8010.partsbnd": 1803488,
+"PARTS/bd_m_8010_l.partsbnd": 518720,
+"PARTS/common_body.tpf": 3107200,
+"PARTS/common_ghost.tpf": 657024,
+"PARTS/fc_f_0000.partsbnd": 31584,
+"PARTS/fc_m_0000.partsbnd": 32720,
+"PARTS/hd_f_0000.partsbnd": 14528,
+"PARTS/hd_f_5010.partsbnd": 419808,
+"PARTS/hd_f_6000.partsbnd": 594432,
+"PARTS/hd_f_6010.partsbnd": 436896,
+"PARTS/hd_f_7000.partsbnd": 431360,
+"PARTS/hd_f_7010.partsbnd": 603584,
+"PARTS/hd_f_8000.partsbnd": 463296,
+"PARTS/hd_f_8010.partsbnd": 439456,
+"PARTS/hd_m_0000.partsbnd": 15872,
+"PARTS/hd_m_0000_l.partsbnd": 15872,
+"PARTS/hd_m_5010.partsbnd": 419808,
+"PARTS/hd_m_6000.partsbnd": 563328,
+"PARTS/hd_m_6010.partsbnd": 563008,
+"PARTS/hd_m_6010_l.partsbnd": 125888,
+"PARTS/hd_m_7000.partsbnd": 439424,
+"PARTS/hd_m_7010.partsbnd": 590560,
+"PARTS/hd_m_8000.partsbnd": 573664,
+"PARTS/hd_m_8010.partsbnd": 582912,
+"PARTS/hd_m_8010_l.partsbnd": 562080,
+"PARTS/hr_f_0000.partsbnd": 13280,
+"PARTS/hr_f_0001.partsbnd": 373408,
+"PARTS/hr_f_0002.partsbnd": 250656,
+"PARTS/hr_f_0003.partsbnd": 271488,
+"PARTS/hr_f_0004.partsbnd": 205280,
+"PARTS/hr_f_0005.partsbnd": 211712,
+"PARTS/hr_f_0007.partsbnd": 201088,
+"PARTS/hr_f_0008.partsbnd": 195520,
+"PARTS/hr_f_0009.partsbnd": 198880,
+"PARTS/hr_m_0000.partsbnd": 46400,
+"PARTS/hr_m_0001.partsbnd": 373760,
+"PARTS/hr_m_0002.partsbnd": 173728,
+"PARTS/hr_m_0003.partsbnd": 191648,
+"PARTS/hr_m_0004.partsbnd": 196352,
+"PARTS/hr_m_0005.partsbnd": 203520,
+"PARTS/hr_m_0007.partsbnd": 248288,
+"PARTS/hr_m_0008.partsbnd": 198304,
+"PARTS/hr_m_0009.partsbnd": 187136,
+"PARTS/lg_f_0000.partsbnd": 2228304,
+"PARTS/lg_f_5010.partsbnd": 2166480,
+"PARTS/lg_f_6000.partsbnd": 1652880,
+"PARTS/lg_f_6010.partsbnd": 1675632,
+"PARTS/lg_f_7000.partsbnd": 1657488,
+"PARTS/lg_f_7010.partsbnd": 1674128,
+"PARTS/lg_f_8000.partsbnd": 1731216,
+"PARTS/lg_f_8010.partsbnd": 1669200,
+"PARTS/lg_m_0000.partsbnd": 1708208,
+"PARTS/lg_m_0000_l.partsbnd": 474336,
+"PARTS/lg_m_5010.partsbnd": 1662512,
+"PARTS/lg_m_6000.partsbnd": 2193872,
+"PARTS/lg_m_6010.partsbnd": 1675568,
+"PARTS/lg_m_6010_l.partsbnd": 453152,
+"PARTS/lg_m_7000.partsbnd": 1666448,
+"PARTS/lg_m_7010.partsbnd": 1655600,
+"PARTS/lg_m_8000.partsbnd": 2186608,
+"PARTS/lg_m_8010.partsbnd": 1675920,
+"PARTS/lg_m_8010_l.partsbnd": 457696,
+"PARTS/wp_a_0100.partsbnd": 144320,
+"PARTS/wp_a_0102.partsbnd": 141664,
+"PARTS/wp_a_0200.partsbnd": 537216,
+"PARTS/wp_a_0201.partsbnd": 535936,
+"PARTS/wp_a_0202.partsbnd": 536064,
+"PARTS/wp_a_0300.partsbnd": 542624,
+"PARTS/wp_a_0404.partsbnd": 534784,
+"PARTS/wp_a_0501.partsbnd": 533760,
+"PARTS/wp_a_0600.partsbnd": 270144,
+"PARTS/wp_a_0602.partsbnd": 538368,
+"PARTS/wp_a_0700.partsbnd": 269824,
+"PARTS/wp_a_0804.partsbnd": 536416,
+"PARTS/wp_a_0900.partsbnd": 136960,
+"PARTS/wp_a_0901.partsbnd": 137920,
+"PARTS/wp_a_0951.partsbnd": 143616,
+"PARTS/wp_a_1002.partsbnd": 864,
+"PARTS/wp_a_1300.partsbnd": 626928,
+"PARTS/wp_a_1301.partsbnd": 235184,
+"PARTS/wp_a_1399.partsbnd": 403552,
+"PARTS/wp_a_1500.partsbnd": 535168,
+"PARTS/wp_a_1501.partsbnd": 540544,
+"PARTS/wp_a_1502.partsbnd": 535808,
+"PARTS/wp_a_1503.partsbnd": 539968,
+"PARTS/wp_a_1508.partsbnd": 539328,
+"PARTS/wp_a_1509.partsbnd": 537632,
+"REMO/scn080000.remobnd": 553920,
+"REMO/scn080200.remobnd": 341568,
+"SCRIPT/event_define.lua": 32975,
+"SCRIPT/global_event.lua": 152178,
+"SCRIPT/m08.luabnd": 527148,
+"SFX/ds_sfxbnd_commoneffects.ffxbnd": 3634164,
+"SFX/ds_sfxbnd_commonresources.ffxbnd": 8641872,
+"SFX/ds_sfxbnd_m08.ffxbnd": 133260,
+"SOUND/ds_bgm_m08.moib": 212,
+"SOUND/ds_bgm_m08.mosb": 1016,
+"SOUND/ds_bgm_m08.mowb": 2073812,
+"SOUND/ds_se_c1030.moib": 380,
+"SOUND/ds_se_c1030.mosb": 1840,
+"SOUND/ds_se_c1030.mowb": 750416,
+"SOUND/ds_se_c2000.moib": 772,
+"SOUND/ds_se_c2000.mosb": 2964,
+"SOUND/ds_se_c2000.mowb": 779440,
+"SOUND/ds_se_c2010.moib": 184,
+"SOUND/ds_se_c2010.mosb": 1028,
+"SOUND/ds_se_c2010.mowb": 245120,
+"SOUND/ds_se_c2020.moib": 688,
+"SOUND/ds_se_c2020.mosb": 3284,
+"SOUND/ds_se_c2020.mowb": 594736,
+"SOUND/ds_se_c6050.moib": 1220,
+"SOUND/ds_se_c6050.mosb": 4672,
+"SOUND/ds_se_c6050.mowb": 1490384,
+"SOUND/ds_se_m08.moib": 2620,
+"SOUND/ds_se_m08.mosb": 7236,
+"SOUND/ds_se_m08.mowb": 918064,
+"SOUND/ds_se_main.moib": 47952,
+"SOUND/ds_se_main.mosb": 116472,
+"SOUND/ds_se_main.mowb": 5089632
+},
+"jobs": {
+"m08_00_00_00": {
+"steps": [
+[
+"convert_map",
+"m08_00_00_00"
+],
+[
+"convert_ai",
+"m08_00_00_00"
+],
+[
+"convert_hit",
+"m08_00_00_00"
+],
+[
+"nvm",
+"m08_00_00_00"
+],
+[
+"convert_sfx",
+"m08_00_00_00"
+],
+[
+"convert_event",
+"m08_00_00_00"
+],
+[
+"convert_snd",
+"m08_00_00_00"
+]
+],
+"weight": 60
+},
+"m08_01_00_00": {
+"steps": [
+[
+"convert_map",
+"m08_01_00_00"
+],
+[
+"convert_ai",
+"m08_01_00_00"
+],
+[
+"convert_hit",
+"m08_01_00_00"
+],
+[
+"nvm",
+"m08_01_00_00"
+],
+[
+"convert_sfx",
+"m08_01_00_00"
+],
+[
+"convert_event",
+"m08_01_00_00"
+],
+[
+"convert_snd",
+"m08_01_00_00"
+]
+],
+"weight": 60
+},
+"m08_02_00_00": {
+"steps": [
+[
+"convert_map",
+"m08_02_00_00"
+],
+[
+"convert_ai",
+"m08_02_00_00"
+],
+[
+"convert_hit",
+"m08_02_00_00"
+],
+[
+"nvm",
+"m08_02_00_00"
+],
+[
+"convert_sfx",
+"m08_02_00_00"
+],
+[
+"convert_event",
+"m08_02_00_00"
+],
+[
+"convert_snd",
+"m08_02_00_00"
+]
+],
+"weight": 60
+},
+"moves": {
+"steps": [
+[
+"convert_chr",
+"moves"
+]
+],
+"weight": 10
+},
+"p0": {
+"steps": [
+[
+"convert_chr",
+"p0"
+]
+],
+"weight": 26
+},
+"p1": {
+"steps": [
+[
+"convert_chr",
+"p1"
+]
+],
+"weight": 26
+},
+"p2": {
+"steps": [
+[
+"convert_chr",
+"p2"
+]
+],
+"weight": 26
+},
+"p3": {
+"steps": [
+[
+"convert_chr",
+"p3"
+]
+],
+"weight": 26
+},
+"p4": {
+"steps": [
+[
+"convert_chr",
+"p4"
+]
+],
+"weight": 26
+},
+"p5": {
+"steps": [
+[
+"convert_chr",
+"p5"
+]
+],
+"weight": 26
+},
+"p6": {
+"steps": [
+[
+"convert_chr",
+"p6"
+]
+],
+"weight": 26
+},
+"p7": {
+"steps": [
+[
+"convert_chr",
+"p7"
+]
+],
+"weight": 26
+},
+"p8": {
+"steps": [
+[
+"convert_chr",
+"p8"
+]
+],
+"weight": 26
+},
+"p9": {
+"steps": [
+[
+"convert_chr",
+"p9"
+]
+],
+"weight": 26
+},
+"faces": {
+"steps": [
+[
+"convert_chr",
+"faces"
+],
+[
+"convert_face",
+null
+]
+],
+"weight": 18
+},
+"enemies": {
+"steps": [
+[
+"convert_chr",
+"c1030"
+],
+[
+"convert_chr",
+"c2000"
+],
+[
+"convert_chr",
+"c2010"
+],
+[
+"convert_chr",
+"c2010b"
+],
+[
+"convert_chr",
+"c2020"
+],
+[
+"convert_rag",
+null
+]
+],
+"weight": 28
+},
+"phantoms": {
+"steps": [
+[
+"convert_chr",
+"g0"
+],
+[
+"convert_chr",
+"g1"
+]
+],
+"weight": 8
+},
+"dragon": {
+"steps": [
+[
+"convert_chr",
+"c6050"
+]
+],
+"weight": 12
+},
+"things": {
+"steps": [
+[
+"convert_chr",
+"o0105_1"
+],
+[
+"convert_chr",
+"o0106_1"
+],
+[
+"convert_chr",
+"o0222_1"
+],
+[
+"convert_chr",
+"o0301"
+],
+[
+"convert_chr",
+"o0400"
+],
+[
+"convert_chr",
+"s9010"
+],
+[
+"convert_chr",
+"bows"
+],
+[
+"convert_shake",
+null
+]
+],
+"weight": 8
+},
+"menus": {
+"steps": [
+[
+"convert_ui",
+null
+]
+],
+"weight": 34
+},
+"loading": {
+"steps": [
+[
+"convert_loading",
+null
+]
+],
+"weight": 8
+},
+"scene": {
+"steps": [
+[
+"convert_scene",
+"scn080000"
+],
+[
+"convert_scene",
+"scn080200"
+],
+[
+"convert_snd",
+"title"
+]
+],
+"weight": 5
+}
+},
+"films": {
+"ds_title": 300,
+"ds_opening": 5196
+},
+"film": {
+"size": "960:544",
+"video": "-c:v libx264 -preset slow -profile:v main -level 3.1 -pix_fmt yuv420p -crf 18 -maxrate 16M -bufsize 16M -refs 3 -g 30 -colorspace bt709 -color_primaries bt709 -color_trc bt709 -color_range tv",
+"audio": "-c:a aac -b:a 160k"
+}
+}

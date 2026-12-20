@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="data:,">
+<title>DeS for PS Vita: converter</title>
+<meta name="description" content="Makes the data files for the DeS homebrew engine on PS Vita from your own game disc, in your browser. Your files never leave your computer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --page: #5e5e5e; --card: #1a1a1a; --row: #252525; --row-hover: #222222; --line: #2c2c2c;
+    --text: #ededed; --muted: #9a9a9a; --dim: #6f6f6f; --icon: #a8a8a8;
+    --green: #4ade5c; --green-bg: #0f3d16; --green-line: #1f7a2c; --red: #ff7b72;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; min-height: 100%; }
+  body { background: var(--page); color: var(--text); font: 15px/1.4 Figtree, system-ui, -apple-system, "Segoe UI", sans-serif;
+         -webkit-font-smoothing: antialiased; display: flex; justify-content: center; align-items: flex-start; }
+  main { width: 100%; max-width: 380px; margin: 0 16px; padding: 12vh 0 48px; display: grid; gap: 8px; }
+  .card { background: var(--card); border-radius: 16px; padding: 8px; box-shadow: 0 10px 30px rgba(0,0,0,.18); }
+  a { color: inherit; text-decoration: none; }
+  svg { width: 20px; height: 20px; flex: none; stroke: var(--icon); fill: none; stroke-width: 1.6;
+        stroke-linecap: round; stroke-linejoin: round; }
+
+  /* header */
+  .head { display: flex; align-items: center; gap: 12px; padding: 2px; }
+  .logo { width: 46px; height: 46px; border-radius: 10px; background: linear-gradient(145deg, #3a3a3a, #232323);
+          display: grid; place-items: center; font-weight: 600; font-size: 15px; letter-spacing: .02em; color: #fff; }
+  .head .t { font-size: 17px; font-weight: 500; }
+  .head .s { color: var(--muted); font-size: 14px; }
+
+  /* rows */
+  .row { display: flex; align-items: center; gap: 10px; width: 100%; min-height: 44px; padding: 8px 10px;
+         border-radius: 10px; border: 0; background: none; color: var(--text); font: inherit; text-align: left; }
+  .row + .row { margin-top: 2px; }
+  button.row, a.row, label.row { cursor: pointer; }
+  button.row:hover, a.row:hover, label.row:hover { background: var(--row-hover); }
+  .row .label { flex: 1; min-width: 0; }
+  .row .label small { display: block; color: var(--muted); font-size: 12.5px; line-height: 1.35; margin-top: 1px;
+                      overflow-wrap: anywhere; }
+  .row .meta { color: var(--muted); font-size: 14px; white-space: nowrap; }
+  .row.ok { background: var(--row); }
+  .row.ok svg.st { stroke: var(--green); }
+  .row.bad .label small { color: var(--red); }
+  .row.bad svg.st { stroke: var(--red); }
+  .sep { height: 1px; background: var(--line); margin: 6px 2px; }
+  .badge { font-size: 12px; font-weight: 500; color: var(--green); background: var(--green-bg);
+           border: 1px solid var(--green-line); border-radius: 6px; padding: 2px 7px; white-space: nowrap; }
+  main.over { outline: 1px dashed var(--muted); outline-offset: -1px; }
+
+  /* switch */
+  .switch { position: relative; width: 44px; height: 24px; flex: none; }
+  .switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer; }
+  .switch span { position: absolute; inset: 0; border-radius: 999px; background: #3a3a3a; transition: background .15s; }
+  .switch span::after { content: ""; position: absolute; top: 3px; left: 3px; width: 18px; height: 18px; border-radius: 50%;
+                        background: #bdbdbd; transition: transform .15s; }
+  .switch input:checked + span { background: #4a4a4a; }
+  .switch input:checked + span::after { transform: translateX(20px); background: #f2f2f2; }
+  .switch input:disabled { cursor: not-allowed; }
+  .switch input:focus-visible + span { outline: 2px solid var(--muted); outline-offset: 2px; }
+
+  /* footer */
+  .foot { display: flex; align-items: center; gap: 10px; padding: 4px 4px 4px 8px; }
+  .foot .info { flex: 1; min-width: 0; }
+  .foot .info .t { font-size: 15px; }
+  .foot .info .s { color: var(--dim); font-size: 13px; overflow-wrap: anywhere; }
+  .btn { display: inline-flex; align-items: center; gap: 8px; border: 0; border-radius: 10px; padding: 10px 14px;
+         background: var(--row); color: var(--text); font: inherit; font-size: 15px; cursor: pointer; }
+  .btn svg { stroke: var(--text); }
+  .btn:hover:not(:disabled) { background: #2e2e2e; }
+  .btn:disabled { color: var(--dim); cursor: not-allowed; }
+  .btn:disabled svg { stroke: var(--dim); }
+  #go:not(:disabled) { background: var(--green); color: #0b1f0e; font-weight: 600; }
+  #go:not(:disabled) svg { stroke: #0b1f0e; }
+  #go:hover:not(:disabled) { background: #6be67a; }
+  .bar { height: 3px; border-radius: 3px; background: var(--line); margin: 6px 8px 2px; overflow: hidden; }
+  .bar i { display: block; height: 100%; width: 0; background: var(--text); transition: width .2s; }
+
+  .msg { padding: 10px 12px; font-size: 14px; color: var(--muted); }
+  .msg code { color: var(--text); font: 12.5px ui-monospace, "Cascadia Mono", Consolas, monospace; overflow-wrap: anywhere; }
+  .msg p { margin: 0 0 8px; } .msg p:last-child { margin: 0; }
+  #error { color: var(--red); }
+  .fine { color: #d4d4d4; font-size: 12px; text-align: center; padding: 8px 12px 0; opacity: .8; }
+  .fine a { text-decoration: underline; }
+  [hidden] { display: none !important; }
+  .msg ol { margin: 0; padding-left: 20px; } .msg li { margin: 4px 0; }
+  .row:disabled { cursor: not-allowed; } button.row:disabled:not(.ok) { opacity: .55; }
+  :focus-visible { outline: 2px solid var(--muted); outline-offset: 2px; }
+</style>
+</head>
+<body>
+<main>
+  <section class="card">
+    <div class="head">
+      <div class="logo" aria-hidden="true">DeS</div>
+      <div style="flex:1;min-width:0">
+        <div class="t">DeS for PS Vita</div>
+        <div class="s">Data converter</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <button class="row" type="button" id="pick-iso">
+      <svg class="st" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 6a6 6 0 0 1 6 6"/></svg>
+      <span class="label">Game ISO<small>Decrypted, US version (BLUS30443)</small></span><span class="meta">Choose</span>
+    </button>
+    <button class="row" type="button" id="pick">
+      <svg class="st" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>
+      <span class="label">Or game folder<small>The one with PS3_GAME in it</small></span><span class="meta">Choose folder</span>
+    </button>
+    <input id="iso" type="file" accept=".iso" hidden>
+    <input id="dir" type="file" webkitdirectory multiple hidden>
+    <div class="sep"></div>
+    <label class="row">
+      <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M12 4v3M12 9v2M12 13v2"/><rect x="10.5" y="15" width="3" height="3" rx=".5"/></svg>
+      <span class="label">Download as zip<small id="zip-note"></small></span>
+      <span class="switch"><input id="zip" type="checkbox" role="switch"><span></span></span>
+    </label>
+    <div class="row">
+      <svg viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+      <span class="label">Runs in your browser</span><span class="meta">Nothing uploaded</span>
+    </div>
+  </section>
+
+  <section class="card" id="error-card" hidden><div class="msg" id="error" role="alert"></div></section>
+
+  <section class="card" id="done" hidden>
+    <div class="msg">
+      <p style="color:var(--text)">Copy to your Vita</p>
+      <ol>
+        <li id="unzip">Unzip the file.</li>
+        <li>Copy the <code>data</code> folder to <code>ux0:</code>, so that the files are in <code>ux0:data/desvita/</code>. USB in VitaShell is the quickest way.</li>
+        <li>Install the VPK if you have not yet (<a href="https://github.com/irxd/des-vita#setup" style="text-decoration:underline">guide</a>), and start it.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="foot">
+      <div class="info">
+        <div class="t" id="status" role="status">Choose your game</div>
+        <div class="s" id="detail">The ISO or the folder</div>
+      </div>
+      <button class="btn" id="go" type="button" disabled>
+        <svg viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3L20 9"/><path d="M20 4v5h-5"/><path d="M20 12a8 8 0 0 1-14 5.3L4 15"/><path d="M4 20v-5h5"/></svg>Convert
+      </button>
+    </div>
+    <div class="bar" id="bar" hidden><i></i></div>
+  </section>
+
+  <p class="fine"><a href="https://github.com/irxd/des-vita#setup">Setup guide and the app for your Vita</a></p>
+  <p class="fine">The converted files are made from your copy of the game: please do not share them. Unofficial fan project, not affiliated with
+    the makers of the game. Uses <a href="https://pyodide.org">Pyodide</a>, <a href="https://github.com/ffmpegwasm/ffmpeg.wasm">ffmpeg.wasm</a> and the file
+    readers of <a href="https://github.com/timboat/demons-souls-recomp">demons-souls-recomp</a>.</p>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>
