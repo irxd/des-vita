@@ -2,7 +2,12 @@
 
 The tutorial level of **Demon's Souls**, running on a **PS Vita** at 30 fps. It is a new engine written for the Vita that plays the data of your own game disc.
 
-> **This repository has no game files.** You need your own copy of the game. The [web converter](https://irxd.github.io/des-vita/) makes the data files from it, in your browser.
+> [!IMPORTANT]
+> **What this repository has:** the [web converter](https://irxd.github.io/des-vita/) with its source code, and the app itself (`DeS_Demo.vpk`) on the [Releases](https://github.com/irxd/des-vita/releases/latest) page.
+>
+> **What it does not have:**
+> - **The engine's source code.** It is not public yet and will be published later.
+> - **Any game files.** You need your own copy of the game; the converter makes the data files from it, in your browser.
 
 <p align="center">
 <img src="docs/screenshots/1-hero.png" width="270" alt="The knight on the bridge"> <img src="docs/screenshots/5-vanguard.png" width="270" alt="Fighting the Vanguard"> <img src="docs/screenshots/6-dragon-god.png" width="270" alt="The Dragon God">
@@ -93,8 +98,6 @@ Something else? [Open an issue](https://github.com/irxd/des-vita/issues) with yo
 ## Questions
 
 **Can you send me the converted files?** No, and please do not share yours. They are made from the game.
-
-**Is the engine's source here?** Not yet. This repository has the converter with its source. The engine's source is planned for later.
 
 **Does it work on PS TV?** Not tested. Locking on needs the touch screen.
 
