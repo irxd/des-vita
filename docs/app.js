@@ -4,7 +4,7 @@ import { readIso } from './iso.js';
 import { makeZip, crc32 } from './zip.js';
 
 const $ = (id) => document.getElementById(id);
-const OUT = 'data/desvita/', PIECE = 300;                    // pictures of a film one worker encodes at a time: ten seconds
+const OUT = 'data/desvita_demo/', PIECE = 300;                    // pictures of a film one worker encodes at a time: ten seconds
 const toFolder = 'showDirectoryPicker' in window;
 let plan, disc, busy = false;
 
@@ -194,7 +194,7 @@ function zipSaver() {
   const end = () => {
     const a = document.createElement('a');
     a.href = URL.createObjectURL(makeZip(entries));
-    a.download = 'desvita-data.zip';
+    a.download = 'desvita_demo-data.zip';
     document.body.append(a); a.click(); a.remove();
     setTimeout(() => URL.revokeObjectURL(a.href), 600_000);
     return 'Your browser is saving the zip';

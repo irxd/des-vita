@@ -37,14 +37,14 @@ If that does not work, see [other ways to get it](https://consolemods.org/wiki/V
 2. Choose your ISO, or the game folder. You do not need to unpack the ISO.
 3. Press **Convert** and choose where to save the files. It takes about 5 to 10 minutes; keep the tab open.
 
-You get a folder `data` with a folder `desvita` in it. If you chose the zip, unzip it first. Nothing is uploaded: everything happens on your PC.
+You get a folder `data` with a folder `desvita_demo` in it. If you chose the zip, unzip it first. Nothing is uploaded: everything happens on your PC.
 
 ### 3. Copy them to the Vita
 
 1. Open VitaShell and press SELECT to connect over USB. (If SELECT starts FTP, change it to USB in VitaShell's settings with START.)
 2. Copy the folder `data` to the top of the memory card and let it merge with the `data` folder that is there.
 
-The files must be here: `ux0:data/desvita/`. For example, `ux0:data/desvita/title.dui`.
+The files must be here: `ux0:data/desvita_demo/`. For example, `ux0:data/desvita_demo/title.dui`.
 
 ### 4. Install the app
 
@@ -78,17 +78,17 @@ The files must be here: `ux0:data/desvita/`. For example, `ux0:data/desvita/titl
 
 | What you see | What to do |
 |---|---|
-| "Game data not found" on the Vita | The files are in the wrong folder, or some are missing. Check that `ux0:data/desvita/title.dui` is there (not `ux0:data/data/desvita/`), and copy them again. |
+| "Game data not found" on the Vita | The files are in the wrong folder, or some are missing. Check that `ux0:data/desvita_demo/title.dui` is there (not `ux0:data/data/desvita_demo/`), and copy them again. |
 | "libshacccg.suprx not found" on the Vita | Do step 1. |
 | The converter says "files are missing" | The dump is not complete, or it is not BLUS30443. |
 | The converter says "still encrypted" | Decrypt the ISO first; the converter cannot do that. [How to decrypt a PS3 ISO](https://consolemods.org/wiki/PS3:Decrypting_PS3_ISOs) |
 | The converter stops, or the tab crashes | The browser ran out of memory. Close other tabs, or use [the slower way](https://irxd.github.io/des-vita/?workers=1) that needs less. |
 
-Something else? [Open an issue](https://github.com/irxd/des-vita/issues) with your Vita model, its firmware, what you did, and the file `ux0:data/desvita/desvita.log`.
+Something else? [Open an issue](https://github.com/irxd/des-vita/issues) with your Vita model, its firmware, what you did, and the file `ux0:data/desvita_demo/desvita.log`.
 
 **Updating:** install the new VPK over the old one. Your saved games stay. The release notes say if you must convert again.
 
-**Removing:** delete the app and the folder `ux0:data/desvita/`. Your saved games are in that folder too.
+**Removing:** delete the app and the folder `ux0:data/desvita_demo/`. Your saved games are in that folder too.
 
 ## Questions
 

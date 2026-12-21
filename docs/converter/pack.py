@@ -1,6 +1,6 @@
 """Packs the converted files for the Vita, whose card is slow: LZ4 in blocks of 256 KB, read by engine/in.c
   port/venv/Scripts/python tools/demake/pack.py          port/demake/data -> port/demake/vita (git-ignored: the user's game data, never share it)
-Copy what is in port/demake/vita to ux0:data/desvita/. Only files that are newer than their packed ones are done again. Needs `pip install lz4`.
+Copy what is in port/demake/vita to ux0:data/desvita_demo/. Only files that are newer than their packed ones are done again. Needs `pip install lz4`.
 """
 import os, shutil, struct, sys
 import lz4.block
