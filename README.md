@@ -48,7 +48,7 @@ The files must be here: `ux0:data/desvita_demo/`. For example, `ux0:data/desvita
 
 ### 4. Install the app
 
-1. Download `DeS.vpk` from the [Releases](https://github.com/irxd/des-vita/releases/latest) page and copy it to the Vita.
+1. Download `DeS_Demo.vpk` from the [Releases](https://github.com/irxd/des-vita/releases/latest) page and copy it to the Vita.
 2. In VitaShell, select it, press the confirm button and accept the question about extended permissions.
 3. Start **DeS**. The first start takes about half a minute longer than later ones.
 
