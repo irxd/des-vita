@@ -102,7 +102,7 @@ Something else? [Open an issue](https://github.com/irxd/des-vita/issues) with yo
 
 **Can you send me the converted files?** No, and please do not share yours. They are made from the game.
 
-**Does it work on PS TV?** It should, but nobody has tested it on a real PS TV yet. It has its own controls for a DualShock 3 or 4, see [Controls](#controls). A PS TV cannot connect to the PC over USB, so copy the files with VitaShell's FTP. If you try it, please [tell us how it went](https://github.com/irxd/des-vita/issues).
+**Does it work on PS TV?** It should, but I haven't tried it on a real PS TV yet. It has its own controls for a DualShock 3 or 4, see [Controls](#controls). A PS TV cannot connect to the PC over USB, so copy the files with VitaShell's FTP. If you try it, please [tell me how it went](https://github.com/irxd/des-vita/issues).
 
 ## Run the converter on your own PC
 
