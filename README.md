@@ -17,7 +17,7 @@ The tutorial level of **Demon's Souls**, running on a **PS Vita** at 30 fps. It 
 
 All pictures are from a real PS Vita.
 
-**In the demo:** character creation, the whole tutorial with its fights, the Vanguard, the Dragon God, and four saved games. The full game is planned; work on it continues next year.
+**In the demo:** character creation, the whole tutorial with its fights, the Vanguard, the Dragon God, and four saved games. The full game is planned: its heaviest areas are already being benchmarked on the Vita, and the real development starts next year.
 
 ## Setup
 
