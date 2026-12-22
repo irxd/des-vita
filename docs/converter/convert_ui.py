@@ -65,6 +65,10 @@ SKIP = re.compile('cursor_button|F03_grayout|F20_icon_overweight|plate_black|lig
 # the Vita build has circle and cross the other way round: cross dodges and runs (the game's 'cancel'), circle acts (its 'conclusion')
 BUTTONS = {'categoryChangeR': 'Ⓡ', 'categoryChangeL': 'Ⓛ', 'shortCutR': '①', 'shortCutL': 'Ⓛ+①', 'cancel': '④', 'conclusion': '③', 'commando': '②',
            'spinReset': 'Touch Screen', 'viewChange': '①', 'selectLR': '㊨', 'selectUD': '⑮', 'selectU': '㊤', 'selectD': '㊦', 'slectMenuSwitch': '⑥', 'selectAll': '⑤'}
+# a PS TV's controller has all the buttons of the PS3's, so there they are the game's own; what then differs is stored a second time, under its number + TV
+TV_BUTTONS = {'categoryChangeR': '⑦', 'categoryChangeL': '⑨', 'shortCutR': '⑧', 'shortCutL': '⑩', 'spinReset': '⑪'}
+TV = 1 << 31
+ONLY_VITA, ONLY_TV = 16, 32                                  # flags of a piece
 # there too circle takes and cross goes back, as in the game (the original's American disc has them the other way round)
 CREATE_BUTTONS = {**BUTTONS, 'selectLR': '⑭', 'spin': '⑰'}
 EVENT, BLOOD, DIALOG, NPC, ITEM, MENU, FILM = range(7)
@@ -490,6 +494,7 @@ def main(what='ui'):
             if d == 'SG cursor':
                 box = (0, 0, 366, 31)
             uv, flags, add, colours, font, align, space = (2, 2, 2, 2), 0, 0, [0xFFFFFFFF] * 4, 0, 0, 0
+            whole = None                                     # the same piece for a PS TV, when it is another there
             if kind == 'Sprite':
                 if more[0] == 'Title' and not more[2] >> 8:      # most of it is black: only the rows with letters
                     lit = np.nonzero(at.blocks('Title')[:box[3] // 4, :, 8:12].any((1, 2)))[0]
@@ -498,6 +503,7 @@ def main(what='ui'):
                 if more[0] == 'SYSTEX_MENU_FACE':            # the picture of the face: drawn by the program
                     continue
                 if d == 'R00' and p[:8] == 'keyguide':       # L2 and R2 beside the tabs: the Vita's are L and R, so without the 2
+                    whole = box, at.cut(more[0], more[1])
                     wide, left = (14, 9) if 'l2' in p else (19 if p[-2:] == '_l' else 15, 7)      # the R's light part reaches further than its dark one
                     box, more = (box[0] + left, box[1], box[0] + left + wide, box[3]), (more[0], (more[1][0], more[1][1], more[1][0] + wide, more[1][3]), *more[2:])
                 if isinstance(more[0], str):
@@ -544,21 +550,27 @@ def main(what='ui'):
                     print('left out:', d, p, kind)
                     continue
             words_of = int.from_bytes(raw[26:28], 'big') if kind == 'Text' and d in OWN_WORDS else 0     # the menu's words it shows by itself
-            pieces += struct.pack('<24s6BH4f4f4I', p.encode()[:23], kind == 'Text', flags, add, font, align, space, words_of, *box, *uv, *colours)
-            n += 1
+            for box, uv, flags in [(box, uv, flags)] if not whole else [(box, uv, flags | ONLY_VITA), (*whole, flags | ONLY_TV)]:
+                pieces += struct.pack('<24s6BH4f4f4I', p.encode()[:23], kind == 'Text', flags, add, font, align, space, words_of, *box, *uv, *colours)
+                n += 1
         dialogs += struct.pack('<20s2I', d.encode(), first, n - first)
 
     words = {}
 
     def say(kind, i, s):
-        def tag(m):
+        def tag(m, tv=False):
             names = CREATE_BUTTONS if create else BUTTONS
+            if tv and m[1] in TV_BUTTONS:
+                return TV_BUTTONS[m[1]]
             if m[1] not in names:
                 print('no button for', m[1])
-            if kind == BLOOD and m[1] == 'viewChange':       # in the game it takes the weapon in both hands, in the menus it changes what they show
+            if kind == BLOOD and m[1] == 'viewChange' and not tv:       # in the game it takes the weapon in both hands, in the menus it changes what they show
                 return '㊧'
             return names.get(m[1], '')
         words[kind << 28 | i] = re.sub(r'<\?(\w+)\?>', tag, s)
+        tv = re.sub(r'<\?(\w+)\?>', lambda m: tag(m, True), s)
+        if tv != words[kind << 28 | i]:
+            words[TV | kind << 28 | i] = tv
     things = []
     if title or what == 'ui':                                # the Profile List; a class's soul level as 330 + the class
         for i in (30901, 31001, 31002):

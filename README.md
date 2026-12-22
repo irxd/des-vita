@@ -61,23 +61,26 @@ The files must be here: `ux0:data/desvita_demo/`. For example, `ux0:data/desvita
 
 **○ confirms and ✕ goes back** in menus.
 
-| Button | What it does |
-|---|---|
-| Left stick / right stick | Move / camera |
-| R | Attack |
-| △ | Strong attack |
-| L | Guard |
-| L + △ | Parry |
-| ✕ | Roll, step back; hold to run |
-| ○ | Open, talk, pick up |
-| □ | Use the item |
-| Tap the screen | Lock on |
-| Up | Next spell |
-| Down | Next item |
-| Left, short | Hold the weapon in one hand or both |
-| Left, long | Change the left hand's weapon |
-| Right | Change the right hand's weapon |
-| START | Menu; also skips a scene |
+The app sees which of the two it runs on. The tutorial's messages and the menus then name the right buttons. On a PS TV the triggers, △ and R3 do what they do on the PS3.
+
+| What it does | PS Vita | PS TV |
+|---|---|---|
+| Move / camera | Left stick / right stick | Left stick / right stick |
+| Attack | R | R1 |
+| Strong attack | △ | R2 |
+| Guard | L | L1 |
+| Parry | L + △ | L2 |
+| Lock on, let go | Tap the screen | R3 (press the right stick) |
+| Another target while locked on | Right stick | Right stick |
+| Hold the weapon in one hand or both | D-pad left, short | △ |
+| Change the left hand's weapon | D-pad left, long | D-pad left |
+| Change the right hand's weapon | D-pad right | D-pad right |
+| Next spell / next item | D-pad up / down | D-pad up / down |
+| Roll, step back; hold to run | ✕ | ✕ |
+| Open, talk, pick up | ○ | ○ |
+| Use the item | □ | □ |
+| Menu; also skips a scene | START | START |
+| Other page of the menu | L / R | L2 / R2 |
 
 ## If something goes wrong
 
@@ -99,7 +102,7 @@ Something else? [Open an issue](https://github.com/irxd/des-vita/issues) with yo
 
 **Can you send me the converted files?** No, and please do not share yours. They are made from the game.
 
-**Does it work on PS TV?** Not tested. Locking on needs the touch screen.
+**Does it work on PS TV?** It should, but nobody has tested it on a real PS TV yet. It has its own controls for a DualShock 3 or 4, see [Controls](#controls). A PS TV cannot connect to the PC over USB, so copy the files with VitaShell's FTP. If you try it, please [tell us how it went](https://github.com/irxd/des-vita/issues).
 
 ## Run the converter on your own PC
 
