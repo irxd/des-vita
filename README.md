@@ -9,6 +9,10 @@ The tutorial level of **Demon's Souls**, running on a **PS Vita** at 30 fps. It 
 > - **The engine's source code.** It is not public yet and will be published later.
 > - **Any game files.** You need your own copy of the game; the converter makes the data files from it, in your browser.
 
+**Watch the trailer:**
+
+<p align="center"><a href="https://youtu.be/1rtqQcBVqhw"><img src="docs/trailer.jpg" width="640" alt="Trailer: DeS Demo, Demon's Souls tutorial level on PS Vita"></a></p>
+
 <p align="center">
 <img src="docs/screenshots/1-hero.png" width="270" alt="The knight on the bridge"> <img src="docs/screenshots/5-vanguard.png" width="270" alt="Fighting the Vanguard"> <img src="docs/screenshots/6-dragon-god.png" width="270" alt="The Dragon God">
 <img src="docs/screenshots/2-create.png" width="270" alt="Character creation"> <img src="docs/screenshots/3-fight.png" width="270" alt="A fight in the ruins"> <img src="docs/screenshots/4-fog.png" width="270" alt="A fight beside a fog gate">
