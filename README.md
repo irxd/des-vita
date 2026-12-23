@@ -92,6 +92,7 @@ The app sees which of the two it runs on. The tutorial's messages and the menus 
 |---|---|
 | "Game data not found" on the Vita | The files are in the wrong folder, or some are missing. Check that `ux0:data/desvita_demo/title.dui` is there (not `ux0:data/data/desvita_demo/`), and copy them again. |
 | "libshacccg.suprx not found" on the Vita | Do step 1. |
+| The converter cannot read your ISO | The message says why. What always works: open the ISO on your computer (on Windows, double-click it), then choose the folder with `PS3_GAME` in it. |
 | The converter says "files are missing" | The dump is not complete, or it is not BLUS30443. |
 | The converter says "still encrypted" | Decrypt the ISO first; the converter cannot do that. [How to decrypt a PS3 ISO](https://consolemods.org/wiki/PS3:Decrypting_PS3_ISOs) |
 | The converter stops, or the tab crashes | The browser ran out of memory. Close other tabs, or use [the slower way](https://irxd.github.io/des-vita/?workers=1) that needs less. |

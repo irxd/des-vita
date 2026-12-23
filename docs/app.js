@@ -1,6 +1,6 @@
 // The page: finds the disc's files, hands the jobs to workers and saves what they make.
 import { FFMPEG } from './sources.js';
-import { readIso } from './iso.js';
+import { findGame, findInImage, fromHandle } from './find.js';
 import { makeZip, crc32 } from './zip.js';
 
 const $ = (id) => document.getElementById(id);
@@ -22,24 +22,19 @@ function row(id, kind, text) {                               // one is in use, t
 }
 
 // ---- the disc ----
-async function walk(dir, path, want, found) {                // only into folders that hold something we need
-  for await (const [name, h] of dir.entries()) {
-    const p = path + name.toUpperCase();
-    if (h.kind === 'directory') { if (want.folders.has(p)) await walk(h, p + '/', want, found); }
-    else if (want.files.has(p)) found.set(want.files.get(p), await h.getFile());
-  }
-}
-
-async function usrdir(h) {                                   // the folder that was chosen, or USRDIR somewhere below it
-  for (const way of [[], ['USRDIR'], ['PS3_GAME', 'USRDIR']]) {
-    let at = h;
-    for (const name of way) {
-      let next;
-      if (at) for await (const [n, x] of at.entries()) if (x.kind === 'directory' && n.toUpperCase() === name) next = x;
-      at = next;
-    }
-    if (at) for await (const [n, x] of at.entries()) if (x.kind === 'directory' && n.toUpperCase() === 'PARAMDEF') return at;
-  }
+const WHY = {                                                // what is wrong with an ISO, and what to do
+  packed: 'This is a zip, rar or 7z file, not an ISO. Unpack it first, then choose the ISO that was in it.',
+  unreadable: 'The browser could not read it. If it is on a network or cloud drive, copy it to this computer first. If another program has it open, close that.',
+  'no image': 'This file is not an ISO that this page can read. Open it on your computer (mount it, or unpack it), then choose the folder with PS3_GAME in it.',
+  damaged: 'This ISO has a file table that this page cannot read. Open it on your computer (mount it, or unpack it), then choose the folder with PS3_GAME in it.',
+  'cut off': 'This ISO is not complete: it ends before the files that should be in it. It may be a copy that stopped early, or only the first part of a split one.',
+};
+function nothing(r, what) {                                  // why the game was not found in an ISO or folder that could be read
+  if (r.why) return WHY[r.why];
+  if (r.other) return `This is not Demon’s Souls: ${what} has a PS3 game in it, but none of the files of this one.`;
+  if (r.short) return 'The file names in it are cut short, so the page cannot tell the files apart. Unpack the ISO with another program, for example 7-Zip, then choose the folder with PS3_GAME in it.';
+  const top = r.top.slice(0, 5).join(', ') + (r.top.length > 5 ? '…' : '');
+  return `There is no PS3_GAME in ${what}. ` + (r.top.length ? `What is in it: ${top}.` : 'It is empty.');
 }
 
 function wanted() {
@@ -52,12 +47,12 @@ function wanted() {
   return { files, folders };
 }
 
-async function check(id, found) {
-  const names = Object.keys(plan.disc), missing = names.filter((n) => !found.has(n));
+async function check(id, r) {
+  const found = r.files ?? new Map(), names = Object.keys(plan.disc), missing = names.filter((n) => !found.has(n));
   disc = null;
   $('done').hidden = $('bar').hidden = true;
   row(id, 'bad', 'Not usable, see below');
-  if (found.size < names.length / 2) fail('This does not look like the game. Choose its ISO, or the folder that has PS3_GAME in it.');
+  if (r.why || !r.game || r.short && missing.length) fail(nothing(r, id === 'pick' ? 'this folder' : 'this ISO'));
   else if (missing.length) fail(`${missing.length} files are missing, for example ${missing[0]}. The dump is not complete, or it is another version than the US one (BLUS30443).`);
   else if (await found.get('PARAM/GAMEPARAM/gameparamna.parambnd').slice(0, 4).text() !== 'BND3') {
     fail('The files are still encrypted. Decrypt the dump first, then choose the decrypted ISO or folder.');
@@ -77,32 +72,29 @@ async function pick() {
   let h;
   try { h = await window.showDirectoryPicker({ id: 'des-disc' }); } catch { return; }
   row('pick', '', 'Checking…');
-  const root = await usrdir(h), found = new Map();
-  if (root) await walk(root, '', wanted(), found);
-  await check('pick', found);
+  let r;
+  try { r = await findGame(fromHandle(h), wanted()); } catch { r = { why: 'unreadable' }; }
+  await check('pick', r);
 }
 
 async function image(file) {
   if (!file) return;
   row('pick-iso', '', 'Checking…');
-  const top = 'PS3_GAME/USRDIR', want = wanted(), found = new Map();
-  let all;
-  try {
-    all = await readIso(file, (p) => top.startsWith(p) || want.folders.has(p.slice(top.length + 1)), (p) => want.files.has(p.slice(top.length + 1)));
-  } catch { /* cut off or damaged: treated as not the game */ }
-  for (const [p, data] of all ?? []) if (p.startsWith(top + '/')) found.set(want.files.get(p.slice(top.length + 1)), data);
-  await check('pick-iso', found);
+  await check('pick-iso', await findInImage(file, wanted()));
 }
 
-function listed(list) {                                      // browsers that hand over a list of all files
-  const want = wanted(), found = new Map(), files = [...list];
-  const mark = files.find((f) => /(^|\/)PARAM\/GAMEPARAM\/gameparamna\.parambnd$/i.test(f.webkitRelativePath));
-  const base = mark ? mark.webkitRelativePath.length - 'PARAM/GAMEPARAM/gameparamna.parambnd'.length : 0;
-  for (const f of files) {
-    const n = want.files.get(f.webkitRelativePath.slice(base).toUpperCase());
-    if (n) found.set(n, f);
+async function listed(list) {                                // browsers that hand over a list of all files
+  const root = { name: '', kids: new Map() };
+  for (const f of list) {
+    const p = f.webkitRelativePath.split('/').slice(1), name = p.pop();
+    let at = root;
+    for (const n of p) { if (!at.kids.has(n)) at.kids.set(n, { name: n, kids: new Map() }); at = at.kids.get(n); }
+    at.kids.set(name, { name, file: async () => f });
   }
-  check('pick', found);
+  const tree = (x) => x.kids ? { name: x.name, list: async () => [...x.kids.values()].map(tree) } : x;
+  let r;
+  try { r = await findGame(tree(root), wanted()); } catch { r = { why: 'unreadable' }; }
+  await check('pick', r);
 }
 
 // ---- the work ----
